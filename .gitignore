@@ -1,0 +1,8 @@
+# Compiled binaries
+/spend-reconcile
+*.exe
+
+# Billing exports: never commit real spend data.
+# Only the fictional sample under examples/ is tracked.
+*.csv
+!examples/sample-cloud-spend.csv

@@ -1,0 +1,12 @@
+# Acme Corp — fictional sample data for spend-reconcile. Not a real bill.
+date,provider,service,description,quantity,active_quantity,unit_price,amount
+2026-11-01,AWS,EC2,Compute instances,1,1,7350.00,7350.00
+2026-11-01,AWS,S3,Object storage,1,1,600.00,600.00
+2026-11-01,AWS,RDS,Managed database,1,1,1100.00,1100.00
+2026-11-01,GCP,Compute Engine,Virtual machines,1,1,950.00,950.00
+2026-11-01,Azure,Virtual Machines,VM fleet,1,1,600.00,600.00
+2026-11-01,AWS,CloudWatch,Monitoring and logs,1,1,180.00,180.00
+2026-11-01,AWS,CloudWatch,Monitoring and logs,1,1,180.00,180.00
+2026-10-01,SaaS,CollabSuite,Team seats,40,40,10.00,400.00
+2026-11-01,SaaS,CollabSuite,Team seats,40,40,13.00,520.00
+2026-11-01,SaaS,DesignTool,Design seats,30,21,20.00,600.00
